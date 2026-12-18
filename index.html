@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="msvalidate.01" content="0C930A4ADBB0E8FA189A9C17547982BF" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Global Document Article Directory</title>
+  <meta name="description" content="Browse the AOL Global Document article directory for information about AOL Desktop Gold login, account access, downloads, installation and reinstalling.">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://saasfirsthelp.com/aolglobaldocument">
+        <span class="brand-icon">A</span>
+        <span>
+          <strong>AOL Global Document</strong>
+          <small>Article Directory</small>
+        </span>
+      </a>
+      <nav class="top-nav">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#articles">All Articles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">KNOWLEDGE & SUPPORT LIBRARY</span>
+        <h1>AOL Global Document</h1>
+        <p class="hero-description">
+          Explore the article directory for guides covering AOL Desktop Gold,
+          account access, downloads, installation and software recovery.
+        </p>
+
+        <div class="search-area">
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search articles, login, download, reinstall..."
+            aria-label="Search articles"
+          >
+          <button type="button" id="searchButton">Search</button>
+        </div>
+
+        <div class="hero-note">
+          Browse the directory to find relevant informational articles.
+        </div>
+      </div>
+    </section>
+
+    <section class="directory-section" id="categories">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">EXPLORE THE LIBRARY</span>
+          <h2>Browse by Category</h2>
+          <p>Choose a topic to explore its related articles.</p>
+        </div>
+      </div>
+
+      <div class="category-grid">
+        <a href="#articles" class="category-card" data-filter="login">
+          <span class="category-number">01</span>
+          <span class="category-icon">↗</span>
+          <h3>Login & Account Access</h3>
+          <p>Sign-in information and account access guides.</p>
+        </a>
+
+        <a href="#articles" class="category-card" data-filter="download">
+          <span class="category-number">02</span>
+          <span class="category-icon">↓</span>
+          <h3>Downloads</h3>
+          <p>Existing-member download and software access topics.</p>
+        </a>
+
+        <a href="#articles" class="category-card" data-filter="install">
+          <span class="category-number">03</span>
+          <span class="category-icon">＋</span>
+          <h3>Installation</h3>
+          <p>Installation information and setup instructions.</p>
+        </a>
+
+        <a href="#articles" class="category-card" data-filter="reinstall">
+          <span class="category-number">04</span>
+          <span class="category-icon">⟳</span>
+          <h3>Reinstallation</h3>
+          <p>Guides for restoring or reinstalling desktop software.</p>
+        </a>
+
+        <a href="#articles" class="category-card" data-filter="account">
+          <span class="category-number">05</span>
+          <span class="category-icon">◎</span>
+          <h3>Existing Accounts</h3>
+          <p>Information for existing members and registered accounts.</p>
+        </a>
+
+        <a href="#articles" class="category-card" data-filter="all">
+          <span class="category-number">06</span>
+          <span class="category-icon">▤</span>
+          <h3>All Articles</h3>
+          <p>View the complete article directory.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="articles-section" id="articles">
+      <div class="section-heading article-heading">
+        <div>
+          <span class="eyebrow">ARTICLE COLLECTION</span>
+          <h2>All Articles</h2>
+          <p>Browse the complete collection of AOL informational resources.</p>
+        </div>
+        <span class="article-count" id="articleCount">Loading articles...</span>
+      </div>
+
+      <div class="filter-row">
+        <button class="filter-button active" data-filter="all">All Articles</button>
+        <button class="filter-button" data-filter="login">Login</button>
+        <button class="filter-button" data-filter="download">Downloads</button>
+        <button class="filter-button" data-filter="install">Installation</button>
+        <button class="filter-button" data-filter="reinstall">Reinstallation</button>
+        <button class="filter-button" data-filter="account">Accounts</button>
+      </div>
+
+      <div class="article-list" id="articleList"></div>
+      <p class="no-results" id="noResults" hidden>No matching articles found. Try another search term.</p>
+    </section>
+
+    <section class="directory-info">
+      <div>
+        <span class="eyebrow">DIRECTORY INFORMATION</span>
+        <h2>About This Article Directory</h2>
+        <p>
+          This directory organizes informational resources about AOL Desktop Gold,
+          including login, account access, downloads, installation and reinstallation.
+          Select an article title to open its corresponding page.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>AOL Global Document</strong>
+        <p>Article directory and informational resource library.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://saasfirsthelp.com/aolglobaldocument">Home</a>
+        <a href="sitemap.html">HTML Sitemap</a>
+        <a href="sitemap.xml">XML Sitemap</a>
+      </div>
+    </div>
+    <div class="copyright">
+      This is an independent informational resource. It is not operated by,
+      affiliated with, sponsored by, or endorsed by AOL.
+    </div>
+  </footer>
+
+  <script>
+    const base = "https://saasfirsthelp.com/aolglobaldocument";
+
+    const urls = [
+      "https://saasfirsthelp.com/aolglobaldocument",
+      "https://saasfirsthelp.com/aolglobaldocument/article",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-sign-in",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-aol-on-this-computer",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-aol-desktop-gold-existing-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-existing-account",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-aol-gold",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/how-to-reinstall-aol-gold-desktop-on-a-new-or-existing-computer",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login-and-account-access-instructions-for-returning-desktop-gold-users",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member-through-your-existing-account-with-complete-download-and-installation-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account-for-returning-users-setting-up-their-software-on-a-new-windows-pc",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member-after-replacing-an-old-computer-and-restoring-your-familiar-desktop-experience",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-and-setup-help-how-current-members-can-locate-account-verify-access-and-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-installation-for-existing-members-what-to-check-before-downloading-and-reinstalling-on-windows",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-existing-account-recovery-how-to-retrieve-download-and-restore-the-application",
+      "https://saasfirsthelp.com/aolglobaldocument/article/downloads-and-installs-aol-existing-members-how-find-available-aol-downloads-and-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-and-reinstall-aol-desktop-gold-current-member-a-guide-to-recovering-existing-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-and-install-aol-desktop-gold-current-member-how-to-access-membership-and-set-up-again",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-reinstall-current-member-steps-to-retrieve-your-existing-software-and-restore-desktop-access",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-desktop-gold-on-this-computer-how-to-restore-aol-desktop-gold-after-replacing-or-resetting-your-windows-pc",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login-complete-guide-to-signing-in-when-your-previous-account-credentials-are-not-working",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-sign-in-how-existing-members-can-access-their-registered-account-and-resolve-login-difficulties",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-aol-on-this-computer-desktop-installation-support-prepare-your-device-for-aol-access",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-application-recovery-guide-refresh-your-existing-software",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-existing-aol-gold-account-member-account-setup-restore-your-desktop-application",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-aol-desktop-gold-existing-member-software-access-instructions-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-existing-account-account-guide-retrieve-previously-purchased-software",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-aol-gold-desktop-access-complete-download-assistance",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-registered-user-resources-access-software-and-updates",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account-previous-retrieval-download-and-setup-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member-member-download-access-step-by-step-installation-guide",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member-existing-account-recovery-complete-software-restoration-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/downloads-and-installs-aol-existing-members",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/install-and-reinstall-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/download-and-install-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/reinstall-desktop-gold-on-this-computer"
+    ];
+
+    function titleFromUrl(url) {
+      const slug = url.split("/").filter(Boolean).pop();
+      if (slug === "aolglobaldocument") return "AOL Global Document";
+      if (slug === "article") return "Article Directory";
+      if (slug === "simplyfy") return "Simplified Guides";
+      return slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    }
+
+    function categoryFromUrl(url) {
+      const slug = url.split("/").pop().toLowerCase();
+
+      if (slug.includes("login") || slug.includes("sign-in") || slug.includes("access")) return "login";
+      if (slug.includes("download") || slug.includes("downloads")) return "download";
+      if (slug.includes("install") && slug.includes("reinstall")) return "reinstall";
+      if (slug.includes("reinstall")) return "reinstall";
+      if (slug.includes("install")) return "install";
+      if (slug.includes("account") || slug.includes("member")) return "account";
+      return "all";
+    }
+
+    const articleList = document.getElementById("articleList");
+    const searchInput = document.getElementById("searchInput");
+    const articleCount = document.getElementById("articleCount");
+    const noResults = document.getElementById("noResults");
+
+    const articles = urls.map((url, index) => ({
+      url,
+      title: titleFromUrl(url),
+      category: categoryFromUrl(url),
+      number: String(index + 1).padStart(2, "0")
+    }));
+
+    let activeFilter = "all";
+
+    function renderArticles() {
+      const term = searchInput.value.trim().toLowerCase();
+
+      const filtered = articles.filter(article => {
+        const matchesTerm = article.title.toLowerCase().includes(term) ||
+                            article.url.toLowerCase().includes(term);
+        const matchesCategory = activeFilter === "all" ||
+                                article.category === activeFilter;
+        return matchesTerm && matchesCategory;
+      });
+
+      articleList.innerHTML = filtered.map(article => `
+        <article class="article-item">
+          <span class="article-number">${article.number}</span>
+          <div class="article-details">
+            <a href="${article.url}">${article.title}</a>
+            <span class="article-url">${article.url}</span>
+          </div>
+          <span class="article-arrow">↗</span>
+        </article>
+      `).join("");
+
+      articleCount.textContent = `${filtered.length} articles`;
+      noResults.hidden = filtered.length !== 0;
+    }
+
+    function setFilter(filter) {
+      activeFilter = filter;
+
+      document.querySelectorAll(".filter-button").forEach(button => {
+        button.classList.toggle("active", button.dataset.filter === filter);
+      });
+
+      renderArticles();
+    }
+
+    document.querySelectorAll(".filter-button").forEach(button => {
+      button.addEventListener("click", () => setFilter(button.dataset.filter));
+    });
+
+    document.querySelectorAll(".category-card").forEach(card => {
+      card.addEventListener("click", () => {
+        setFilter(card.dataset.filter);
+      });
+    });
+
+    searchInput.addEventListener("input", renderArticles);
+    document.getElementById("searchButton").addEventListener("click", renderArticles);
+
+    renderArticles();
+  </script>
+</body>
+</html>
