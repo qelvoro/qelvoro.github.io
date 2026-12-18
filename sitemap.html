@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Sitemap | AOL Global Document</title>
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://saasfirsthelp.com/aolglobaldocument/sitemap.html">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .sitemap-page {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 25px;
+    }
+    .sitemap-page h1 {
+      color: #14283f;
+      margin-bottom: 12px;
+    }
+    .sitemap-page p {
+      color: #718096;
+      margin-bottom: 25px;
+    }
+    .sitemap-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+    .sitemap-list li {
+      padding: 14px 17px;
+      background: white;
+      border: 1px solid #e1e8ef;
+      border-radius: 7px;
+      overflow-wrap: anywhere;
+    }
+    .sitemap-list a {
+      color: #203c58;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .sitemap-list a:hover {
+      color: #08777d;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="https://saasfirsthelp.com/aolglobaldocument">
+        <span class="brand-icon">A</span>
+        <span><strong>AOL Global Document</strong><small>HTML Sitemap</small></span>
+      </a>
+      <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="sitemap.xml">XML Sitemap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="sitemap-page">
+    <span class="eyebrow">WEBSITE NAVIGATION</span>
+    <h1>HTML Sitemap</h1>
+    <p>Browse all pages and articles in the AOL Global Document directory.</p>
+    <ul class="sitemap-list" id="sitemapList"></ul>
+  </main>
+
+  <script>
+    const urls = [
+      "https://saasfirsthelp.com/aolglobaldocument",
+      "https://saasfirsthelp.com/aolglobaldocument/article",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-sign-in",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-aol-on-this-computer",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-aol-desktop-gold-existing-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-existing-account",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-aol-gold",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/article/how-to-reinstall-aol-gold-desktop-on-a-new-or-existing-computer",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login-and-account-access-instructions-for-returning-desktop-gold-users",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member-through-your-existing-account-with-complete-download-and-installation-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account-for-returning-users-setting-up-their-software-on-a-new-windows-pc",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member-after-replacing-an-old-computer-and-restoring-your-familiar-desktop-experience",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-and-setup-help-how-current-members-can-locate-account-verify-access-and-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-installation-for-existing-members-what-to-check-before-downloading-and-reinstalling-on-windows",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-existing-account-recovery-how-to-retrieve-download-and-restore-the-application",
+      "https://saasfirsthelp.com/aolglobaldocument/article/downloads-and-installs-aol-existing-members-how-find-available-aol-downloads-and-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-and-reinstall-aol-desktop-gold-current-member-a-guide-to-recovering-existing-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-and-install-aol-desktop-gold-current-member-how-to-access-membership-and-set-up-again",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-reinstall-current-member-steps-to-retrieve-your-existing-software-and-restore-desktop-access",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-desktop-gold-on-this-computer-how-to-restore-aol-desktop-gold-after-replacing-or-resetting-your-windows-pc",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-login-complete-guide-to-signing-in-when-your-previous-account-credentials-are-not-working",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-sign-in-how-existing-members-can-access-their-registered-account-and-resolve-login-difficulties",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-aol-on-this-computer-desktop-installation-support-prepare-your-device-for-aol-access",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-application-recovery-guide-refresh-your-existing-software",
+      "https://saasfirsthelp.com/aolglobaldocument/article/install-existing-aol-gold-account-member-account-setup-restore-your-desktop-application",
+      "https://saasfirsthelp.com/aolglobaldocument/article/download-aol-desktop-gold-existing-member-software-access-instructions-complete-installation",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-download-existing-account-account-guide-retrieve-previously-purchased-software",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-aol-gold-desktop-access-complete-download-assistance",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-downloads-for-existing-members-registered-user-resources-access-software-and-updates",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-gold-desktop-download-existing-account-previous-retrieval-download-and-setup-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/article/reinstall-aol-desktop-gold-current-member-member-download-access-step-by-step-installation-guide",
+      "https://saasfirsthelp.com/aolglobaldocument/article/aol-desktop-gold-reinstall-current-member-existing-account-recovery-complete-software-restoration-instructions",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/downloads-and-installs-aol-existing-members",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/install-and-reinstall-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/download-and-install-aol-desktop-gold-current-member",
+      "https://saasfirsthelp.com/aolglobaldocument/simplyfy/reinstall-desktop-gold-on-this-computer"
+    ];
+
+    function makeTitle(url) {
+      const slug = url.split("/").filter(Boolean).pop();
+      if (slug === "aolglobaldocument") return "AOL Global Document";
+      if (slug === "article") return "Article Directory";
+      if (slug === "simplyfy") return "Simplified Guides";
+      return slug.replace(/-/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    }
+
+    document.getElementById("sitemapList").innerHTML = urls.map(url =>
+      `<li><a href="${url}">${makeTitle(url)}</a></li>`
+    ).join("");
+  </script>
+</body>
+</html>
