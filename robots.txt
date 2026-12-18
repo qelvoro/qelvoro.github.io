@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qelvoro.github.io/sitemap.xml
